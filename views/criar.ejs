@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+ <%- include('./parciais/head.ejs') %>
+
+<body> 
+<%- include('./parciais/nav.ejs') %>
+  <h1><%= titulo %></h1>
+    
+    <div class="criar-conteudo-blog">
+      <form action="/blog/criar" method="POST">
+        <input type="text" name="titulodoblog" placeholder="Título">
+        <input type="text" name="textocurtodoblog" placeholder="Texto curto">
+        <textarea name="conteudodoblog" placeholder="Conteúdo"></textarea>
+
+        <button type="submit">Salvar</button>
+      </form>
+    </div>
+    <p><a href="/novoblog">Visualizar as postagens</a></p>
+  <%- include('./parciais/footer.ejs') %>
+</body>
+</html>
